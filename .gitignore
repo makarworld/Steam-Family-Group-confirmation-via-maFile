@@ -1,0 +1,8 @@
+cookies.json
+mafiles/*.maFile
+*.maFile
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
